@@ -1,0 +1,6 @@
+{
+  "name": "Jomi Analyzer BD",
+  "description": "Bangladesh Land Deed / দলিল Intelligence & Land Share Calculator - Analyze deeds, extract structured details, and calculate land shares automatically.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
